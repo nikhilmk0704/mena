@@ -1,0 +1,1002 @@
+.pos .screenbody{
+    overflow: hidden !important;
+}
+.main{
+    position: unset;
+}
+.header{
+    height: 35px;
+}
+.top-nav>li>a:not(.header__nav__text)>.zmdi{
+    font-size: 1.2rem;
+}
+.top-nav>li>a:not(.header__nav__text){
+    min-width: 35px;
+}
+.main_content{
+    padding: 0px 10px;
+}
+.alert{
+    padding: 0.4rem 1.5rem;
+}
+.alert-dismissible .close{
+    padding: 0.4rem 1.5rem;
+}
+
+.bdw-3{
+    border-width: 3px !important;
+}
+
+.vh-60{
+    height: 60vh !important;
+}
+
+.of-auto{
+    overflow: auto !important;
+}
+
+.min-vh-60 {
+    min-height: 60vh !important;
+}
+
+.min-vh-50 {
+    min-height: 50vh !important;
+}
+
+.min-vh-75 {
+    min-height: 75vh !important;
+}
+
+.min-vh-35{
+    min-height: 35vh !important;
+}
+
+.bg-light-gray{
+    background-color: #eee;
+}
+
+.pr-20{
+    padding-right: 21px !important;
+}
+.pr-30{
+    padding-right: 31px !important;
+}
+
+.pos-controls{
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+
+.pos-controls .pos-left-controls{
+    width: 47%;
+}
+.pos-controls .pos-right-controls{
+    width: 53%;
+    /*border-left: 1px solid #ccc;*/
+}
+.pos-controls a.btn-pos{
+    display: block;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.pos-controls a.btn-pos:hover{
+    background-color: #f8f8f8;
+}
+
+.pos-controls a.btn-pos.btn-payment{
+    border-top: 1px solid #ccc;
+    padding: 50px 15px;
+}
+
+.pos-controls a.btn-pos.btn-payment i{
+    font-size: 4rem;
+    display: block;
+}
+
+.pos-controls a.btn-pos.btn-calculator{
+    display: inline-block;
+    padding: 10px 25px;
+    font-size: 1.5rem;
+    border-bottom: 1px solid #ccc;
+    border-left: 1px solid #ccc;
+    margin-right: -4px;
+}
+
+.pos-controls a.btn-pos.btn-calculator + .pos-controls a.btn-pos.btn-calculator{
+    border-left: 1px solid #ccc;
+}
+
+.pos-controls a.btn-pos.btn-calculator.other-btns{
+    font-size: 1rem;
+    padding: 17px 27px 13px;
+}
+
+.pos-controls a.btn-pos.btn-calculator.active{
+    background-color: #32c787 !important;
+    color: #fff !important;
+}
+
+.pos-controls a.btn-pos.btn-calculator.active:hover{
+    background-color: #27915e !important;
+}
+
+.pos{
+    direction: ltr;
+    padding: 0;
+    margin: 0;
+    background-color: #f0eeee;
+    color: #555555;
+    font-size: 12px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    text-shadow: none;
+    overflow: hidden;
+}
+.pos .pos-content{
+    width: 100%;
+    position: absolute;
+    top: 35px;
+    bottom: 0;
+    background: #F0EEEE;
+}
+.pos .window{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    display: table;
+    border: none;
+    overflow: hidden;
+}
+.pos .window .subwindow{
+    display: table-row;
+    width: 100%;
+    height: 100%;
+}
+.pos .subwindow .subwindow-container{
+    height: 100%;
+    display: table-cell;
+    position: relative;
+}
+.pos .subwindow .subwindow-container-fix{
+    height: 100%;
+    position: relative;
+}
+.pos .screen{
+    position: absolute;
+    text-align: center;
+    top: 0px;
+    bottom: 0px;
+    width: 100%;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+}
+.pos .leftpane{
+    webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+    box-sizing: border-box;
+    position: absolute;
+    left: 0;
+    width: 440px;
+    top: 0px;
+    bottom: 0;
+    border-right: solid 1px #CECBCB;
+    border-right: solid 3px #787878;
+    background: #e2e2e2;
+}
+.pos .order-container{
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    background: white;
+}
+.pos .order-scroller{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+.pos .order{
+    background: white;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    font-size: 16px;
+    text-align: left;
+    max-width: 500px;
+    -webkit-transform: translate3d(0,0,0);
+}
+.pos ul, .pos ol{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+.pos li{
+    list-style-type: none;
+}
+.pos .order .orderline{
+    width: 100%;
+    margin: 0px;
+    padding-top: 3px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    cursor: pointer;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+    box-sizing: border-box;
+    -webkit-transition: background 250ms ease-in-out;
+    -moz-transition: background 250ms ease-in-out;
+    transition: background 250ms ease-in-out;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.pos .order .orderline.selected{
+    background: rgba(140,143,183,0.2);
+    -webkit-transition: background 250ms ease-in-out;
+    -moz-transition: background 250ms ease-in-out;
+    transition: background 250ms ease-in-out;
+    cursor: default;
+}
+
+.pos .order .orderline .product-name{
+    padding: 0;
+    display: inline-block;
+    font-weight: bold;
+    width: 78%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.pos .order .orderline .price{
+    padding: 0;
+    font-weight: bold;
+    float: right;
+}
+
+.pos .order .orderline .info-list{
+    color: #888;
+    margin-left: 10px;
+}
+
+.pos .order .orderline .info-list em{
+    color: #777;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.pos .order .summary{
+    width: 100%;
+    text-align: right;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.pos .order .summary.clearfix:after{
+    content: " ";
+    display: block;
+    visibility: hidden;
+    line-height: 0;
+    height: 0;
+    clear: both
+}
+
+.pos .order .summary .line{
+    float: right;
+    margin-right: 15px;
+    margin-left: 15px;
+    padding-top: 5px;
+    border-top: solid 2px;
+    border-color: #777;
+}
+.pos .order .summary .total{
+    font-size: 22px;
+}
+.pos .order .summary .line .subentry{
+    font-size: 16px;
+    font-weight: normal;
+    text-align: center;
+}
+.pos .window .subwindow-container .collapsed{
+    height: 0px;
+}
+.pos .leftpane .pads{
+    border-top: solid 3px rgb(110, 200, 155);
+}
+.pos .control-buttons{
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-flow: row wrap;
+    flex-flow: row wrap;
+    padding: 8px 16px 0px 11px;
+    margin-bottom: -6px;
+}
+.pos .oe_hidden{
+    display: none !important;
+}
+
+.pos button{
+    box-shadow: none;
+    outline: none;
+    border: none;
+}
+
+.pos button, .pos a.button{
+    display: inline-block;
+    cursor: pointer;
+    padding: 4px 10px;
+    font-size: 11px;
+    border: 1px solid #cacaca;
+    background: #e2e2e2;
+    border-radius: 3px;
+}
+
+.pos .actionpad{
+    display: inline-block;
+    float: left;
+    padding: 0;
+    margin: 16px;
+    margin-top: 8px;
+    margin-right: 0;
+    text-align: center;
+    vertical-align: top;
+    width: 186px;
+    border: none;
+    border-radius: 0;
+    border-top: 1px solid;
+    border-left: 1px solid;
+    border-color: #bfbfbf;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.pos .actionpad .button{
+    position: relative;
+    display: block;
+    height: 54px;
+    width: 100%;
+    font-weight: bold;
+    vertical-align: middle;
+    color: #555555;
+    font-size: 14px;
+    border-radius: 0;
+    border: none;
+    border-right: 1px solid;
+    border-bottom: 1px solid;
+    border-color: #bfbfbf;
+    transition: all 150ms linear;
+}
+
+.pos .actionpad .button.btn-partial{
+    display: inline-block;
+    width: 50%;
+    float: left;
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+    text-align: center;
+}
+
+.pos .actionpad .button.btn-pos-action .zmdi{
+    position: absolute;
+    left: 13px;
+    top: 13px;
+    margin-right: 8px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.5);
+    line-height: 30px;
+    width: 30px;
+    border-radius: 100%;
+}
+
+.pos .actionpad .button.btn-pos-action{
+    padding-left: 45px;
+    padding-right: 10px;
+    line-height: 15px;
+}
+.pos .actionpad .button.btn-pos-action small{
+    font-size: 0.7rem;
+}
+.pos .actionpad .button:first-child{
+    border-top-left-radius: 4px;
+}
+.pos .actionpad .button:hover{
+    background: #efefef;
+}
+.pos .actionpad .button:active{
+    background: black;
+    border-color: black;
+    color: white;
+}
+.pos .actionpad .button.pay{
+    /*height: 162px;*/
+    height: 108px;
+    line-height: 10px;
+}
+.pos .actionpad .button:last-child{
+    border-bottom-left-radius: 4px;
+}
+.pos .actionpad .button.pay .pay-circle{
+    display: block;
+    /*font-size: 32px;*/
+    /*line-height: 54px;*/
+    /*padding-top: 6px;*/
+    background: rgb(86, 86, 86);
+    color: white;
+    /*width: 60px;*/
+    margin: auto;
+    /*border-radius: 30px;*/
+    margin-bottom: 10px;
+    font-size: 23px;
+    line-height: 30px;
+    padding-top: 0px;
+    width: 30px;
+    border-radius: 50%;
+}
+
+.pos .numpad{
+    display: inline-block;
+    float: right;
+    text-align: center;
+    width: 216px;
+    margin: 16px;
+    margin-top: 8px;
+    margin-left: 0px;
+    border: none;
+    border-radius: 0;
+    border-top: 1px solid;
+    border-color: #bfbfbf;
+    border-top-right-radius: 4px;
+}
+
+.pos .input-button{
+    font-size: 24px;
+}
+
+.pos .numpad button{
+    float: left;
+    height: 54px;
+    width: 54px;
+    font-weight: bold;
+    vertical-align: middle;
+    color: #555555;
+    border-radius: 0;
+    border: none;
+    border-right: 1px solid;
+    border-bottom: 1px solid;
+    border-color: #bfbfbf;
+    transition: all 150ms linear;
+}
+.pos .numpad button:hover{
+    background: #efefef;
+}
+
+.pos .numpad button:nth-child(4){
+    border-top-right-radius: 4px;
+}
+.pos .numpad button:last-child{
+    border-bottom-right-radius: 4px;
+}
+.pos .mode-button.selected-mode{
+    color: white;
+    background: #6EC89B;
+    border-color: transparent;
+}
+.pos .mode-button.selected-mode:hover{
+    background: #6EC89B;
+    color: white;
+    border-color: transparent;
+}
+
+.pos .order .order-empty{
+    text-align: center;
+    margin: 48px;
+    color: #DDD;
+}
+
+.pos .order .order-empty .zmdi{
+    font-size: 64px;
+}
+
+.pos .order .order-empty h1{
+    font-size: 20px;
+    color: #ddd;
+}
+
+.pos .rightpane{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 440px;
+    right: 0;
+    vertical-align: top;
+    -webkit-transform: translate3d(0,0,0);
+}
+
+.pos .screen .layout-table{
+    border: none;
+    width: 100%;
+    height: 100%;
+}
+
+.pos .screen .header-row{
+    border: none;
+    width: 100%;
+    height: 0px;
+}
+.pos .screen .header-cell{
+    border: none;
+    width: 100%;
+    height: 0px;
+}
+.pos .rightpane-header{
+    padding: 0;
+    height: 48px;
+    border-bottom: 1px solid #c7c7c7;
+    background: #d3d3d3;
+    text-align: center;
+}
+.pos .breadcrumbs{
+    display: inline-block;
+    text-align: left;
+    float: left;
+}
+.pos .breadcrumb{
+    float: left;
+    display: inline-block;
+    line-height: 48px;
+    height: 48px;
+    min-width: 48px;
+}
+.pos .breadcrumb:last-child{
+    padding-right: 3px;
+    border-right: 1px solid #c5c5c5;
+}
+.pos .breadcrumb-button{
+    display: inline-block;
+    padding: 0 9px;
+    vertical-align: top;
+    color: #808080;
+    font-size: 14px;
+    cursor: pointer;
+}
+.pos .breadcrumb-button.breadcrumb-home{
+    line-height: 50px;
+    padding: 0;
+    width: 50px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.pos .searchbox{
+    position: absolute;
+    right: 2px;
+    width: 100%;
+}
+
+.pos .searchbox input{
+    width: 98%;
+    border: 1px solid #cecbcb;
+    padding: 10px 20px;
+    padding-left: 38px;
+    margin: 3px;
+    background: url(../img/search.png) no-repeat 15px;
+    background-color: white;
+    border-radius: 20px;
+    font-size: 13px;
+}
+.pos .search-clear{
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 11px;
+    left: 11px;
+    cursor: pointer;
+}
+
+.pos .screen .content-row{
+    width: 100%;
+    height: 100%;
+}
+
+.pos .screen .content-cell{
+    width: 100%;
+    height: 100%;
+    padding: 0px;
+}
+.pos .screen .content-cell .content-container{
+    height: 100%;
+    position: relative;
+}
+.pos .product-list-container{
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+.pos .product-list-scroller{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    -webkit-transform: translate3d(0,0,0);
+}
+.pos .product-list{
+    padding: 10px;
+    text-align: left;
+    -webkit-transform: translate3d(0,0,0);
+}
+.pos .product{
+    position: relative;
+    vertical-align: top;
+    display: inline-block;
+    line-height: 100px;
+    font-size: 11px;
+    margin: 8px !important;
+    width: 122px;
+    height: 115px;
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 3px;
+    border-bottom-width: 3px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.pos .product .product-img{
+    position: relative;
+    width: 120px;
+    height: 100px;
+    background: white;
+    text-align: center;
+}
+.pos .product .product-img img{
+    max-height: 100px;
+    max-width: 120px;
+    vertical-align: middle;
+}
+.pos .product .price-tag{
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    vertical-align: top;
+    color: white;
+    line-height: 13px;
+    background: #7f82ac;
+    padding: 2px 5px;
+    border-radius: 2px;
+}
+.pos .product .product-name{
+    position: absolute;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+    box-sizing: border-box;
+    bottom: 0;
+    top: auto;
+    line-height: 14px;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    background: -webkit-linear-gradient(-90deg,rgba(255,255,255,0),rgba(255,255,255,1), rgba(255,255,255,1));
+    background: -moz-linear-gradient(-90deg,rgba(255,255,255,0),rgba(255,255,255,1), rgba(255,255,255,1));
+    background: -ms-linear-gradient(-90deg,rgba(255,255,255,0),rgba(255,255,255,1), rgba(255,255,255,1));
+    padding: 3px;
+    padding-top: 15px;
+}
+
+.contacts__item{
+    border: 1px solid #f1f1f1;
+    padding: 10px 5px !important;
+}
+.contacts__info small{
+    font-size: 0.8rem;
+}
+
+.payment-screen{
+    z-index: 20;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background: #F0EEEE;
+}
+
+.payment-screen .screen-content{
+    border-left: dashed 1px rgb(215,215,215);
+    border-right: dashed 1px rgb(215,215,215);
+}
+
+.payment-screen .top-content{
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    right: 0px;
+    height: 64px;
+    border-bottom: dashed 1px rgb(215,215,215);
+    text-align: center;
+}
+
+.payment-screen .top-content .button{
+    position: absolute;
+    top: 0px;
+    line-height: 32px;
+    padding: 3px 13px;
+    font-size: 20px;
+    background: rgb(230, 230, 230);
+    margin: 12px;
+    border-radius: 3px;
+    border: solid 1px rgb(209, 209, 209);
+    cursor: pointer;
+    transition: all 150ms linear;
+}
+
+.payment-screen .top-content .button.back{
+    left: 0px;
+    margin-left: 16px;
+}
+
+.payment-screen .top-content .button.next{
+    right: 0px;
+    margin-right: 16px;
+}
+
+.payment-screen .top-content .button:active{
+    background: black;
+    color: white;
+}
+
+.payment-screen .top-content h1{
+    margin-top: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+.payment-screen .left-content{
+    position: absolute;
+    left: 0px;
+    top: 64px;
+    bottom: 0px;
+    right: 50%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    border-right: dashed 1px rgb(215,215,215);
+    width: 30%;
+}
+
+.pos .scrollable-y{
+    overflow: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+}
+
+.payment-screen .paymentmethods{
+    margin: 16px;
+}
+
+.payment-screen .paymentmethods .button{
+    background: #e2e2e2;
+    line-height: 74px;
+    font-size: 16px;
+    border: solid 1px rgb(202, 202, 202);
+    border-top-width: 0px;
+    cursor: pointer;
+    text-align: center;
+}
+.payment-screen .paymentmethods .button:active{
+    background: black;
+    border-color: black;
+    color: white;
+}
+
+.payment-screen .paymentmethods .button:first-child{
+    border-top-width: 1px;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+}
+
+.payment-screen .paymentmethods .button:last-child {
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+.payment-screen .paymentlines-container {
+    padding: 16px;
+    padding-top: 0;
+    border-bottom: dashed 1px gainsboro;
+    min-height: 154px;
+}
+
+.payment-screen .paymentlines{
+    width: 100%;
+}
+
+.payment-screen .paymentlines .label > *{
+    font-size: 16px;
+    padding: 8px;
+}
+.payment-screen .paymentlines tbody {
+    background: white;
+    border-radius: 3px;
+}
+.payment-screen .paymentline {
+    font-size: 22px;
+}
+.payment-screen .paymentline.selected {
+    background: #6EC89B;
+    color: white;
+}
+
+.payment-screen .paymentline > *{
+    padding: 8px 12px;
+}
+
+.payment-screen .paymentline .col-due, .payment-screen .paymentline .col-tendered, .payment-screen .paymentline .col-change{
+    min-width: 90px;
+}
+.payment-screen .paymentline.selected .edit {
+    background: white;
+    color: #6EC89B;
+    outline: 3px blue;
+    box-shadow: 0px 0px 0px 3px #6EC89B;
+    position: relative;
+    border-radius: 3px;
+}
+
+.payment-screen .paymentline .col-change.highlight{
+    background: rgb(184, 152, 204);
+}
+.payment-screen .paymentline .col-name {
+    font-size: 16px;
+}
+
+.payment-screen .right-content {
+    position: absolute;
+    top: 64px;
+    bottom: 0px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    left: 30%;
+    right: 0px;
+}
+
+.payment-screen .paymentline .delete-button {
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Payment Numpad */
+.payment-screen .payment-numpad {
+    display: inline-block;
+    width: 50%;
+    box-sizing: border-box;
+    padding: 16px;
+    text-align: center;
+    float: left;
+}
+
+.payment-screen .payment-numpad .numpad {
+    float: none;
+    border-radius: 4px;
+    border-top: 1px solid;
+    border-left: 1px solid;
+    border-color: #cacaca;
+    width: 300px;
+    overflow: hidden;
+    margin: 0;
+}
+.payment-screen .payment-numpad .numpad button {
+    width: 74px;
+    height: 74px;
+}
+.payment-screen .payment-numpad .numpad button:first-child {
+    border-top-left-radius: 4px;
+}
+.payment-screen .numpad button:nth-child(4) {
+    border-top-right-radius: 4px;
+}
+.payment-screen .mode-button{
+    font-size: 14px;
+}
+
+.payment-screen .payment-buttons{
+    display: inline-block;
+    width: 50%;
+    box-sizing: border-box;
+    padding: 16px;
+    padding-left: 0;
+    float: right;
+}
+
+.payment-screen .payment-buttons .button {
+    background: #e2e2e2;
+    line-height: 73px;
+    font-size: 16px;
+    padding: 0px 8px;
+    border: solid 1px rgb(200, 200, 200);
+    border-top-width: 0;
+    cursor: pointer;
+    text-align: center;
+    position: relative;
+    transition: background-color, border-color, color 150ms linear;
+}
+
+.payment-screen .payment-buttons .button:first-child {
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-top-width: 1px;
+}
+
+.payment-screen .payment-buttons .button:last-child {
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+.payment-screen .payment-buttons .button .zmdi {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    width: 48px;
+    height: 48px;
+    line-height: 48px;
+    margin-top: -25px;
+    vertical-align: middle;
+    border-radius: 26px;
+    border: 1px solid rgba(0,0,0,0.2);
+    border-image-source: initial;
+    border-image-slice: initial;
+    border-image-width: initial;
+    border-image-outset: initial;
+    border-image-repeat: initial;
+    background: rgba(255,255,255,0.4);
+    font-size: 20px;
+    transition: all 150ms linear;
+}
+
+.payment-screen .sale-summary{
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: right;
+    position: relative;
+}
+
+.payment-screen .sale-summary .title{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #ccc;
+    padding: 5px 10px;
+}
+
+.payment-screen .sale-summary .number{
+    display: block;
+    font-weight: bold;
+    font-size: 2rem;
+    margin-top: 10px;
+}

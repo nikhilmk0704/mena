@@ -1,0 +1,67 @@
+body{
+    font-size: 0.9rem !important;
+    color: #000 !important;
+    padding: 0px 5px;
+    width: 3in;
+    margin: 0px;
+    font-family: Verdana !important;
+    text-shadow: none !important;
+}
+
+h3.company_title{
+    margin: 0px !important;
+    padding: 0px !important;
+}
+
+h5.print_title {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+h5.print_title small{
+    font-size: 0.9rem;
+}
+
+table.table{
+    margin: 0px !important;
+    /*width: 99%;*/
+}
+
+table.table tr td{
+    padding: 0px;
+}
+
+tr.spacer-5{
+    height: 5px;
+}
+tr.spacer-10{
+    height: 10px;
+}
+tr.spacer-20{
+    height: 20px;
+}
+
+td.all-borders{
+    border-top: 1px solid #000 !important;
+    border-bottom: 1px solid #000 !important;
+    border-right: 1px solid #000 !important;
+    border-left: 1px solid #000 !important;
+}
+
+@media print {
+    body{
+        margin-left: 20px !important;
+    }
+    td.bg-dark{
+        background-color: #495057!important;
+        -webkit-print-color-adjust: exact;
+    }
+    /*text-white p-1 pl-2*/
+    .receipt{
+        width: 4.3in !important;
+    }
+    td.bg-black{
+        background: #000 !important;
+        background-color: #000 !important;
+        -webkit-print-color-adjust: exact;
+    }
+}
